@@ -1,0 +1,21 @@
+{
+  "name": "clauseiq",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n web,api -c blue,green \"npm run dev -w @clauseiq/web\" \"npm run start:dev -w @clauseiq/api\"",
+    "dev:web": "npm run dev -w @clauseiq/web",
+    "dev:api": "npm run start:dev -w @clauseiq/api",
+    "build": "npm run build -w @clauseiq/api && npm run build -w @clauseiq/web",
+    "build:web": "npm run build -w @clauseiq/web",
+    "build:api": "npm run build -w @clauseiq/api",
+    "lint": "npm run lint -w @clauseiq/web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
