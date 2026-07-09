@@ -45,7 +45,7 @@ export function Nav() {
         </ul>
 
         <a
-          href="#product"
+          href="/login"
           className="rounded-full bg-primary-text px-5 py-2 text-sm font-medium text-background transition-all duration-300 hover:bg-primary-text/85"
         >
           Try ClauseIQ

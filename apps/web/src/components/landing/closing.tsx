@@ -11,7 +11,7 @@ export function Closing() {
         </h2>
         <div className="mt-10">
           <a
-            href="#product"
+            href="/login"
             className="inline-flex items-center justify-center rounded-full bg-primary-text px-8 py-4 text-sm font-medium text-background transition-all duration-300 hover:bg-primary-text/85"
           >
             Analyze a document

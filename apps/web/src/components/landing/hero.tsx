@@ -29,7 +29,7 @@ export function Hero() {
 
           <div className="opacity-0-start animate-fade-in-up animation-delay-450 mt-10 flex flex-col gap-4 sm:flex-row">
             <a
-              href="#product"
+              href="/login"
               className="inline-flex items-center justify-center rounded-full bg-primary-text px-7 py-3.5 text-sm font-medium text-background transition-all duration-300 hover:bg-primary-text/85"
             >
               Analyze a document
